@@ -1,7 +1,7 @@
 """common file for paths and constants, so that no other file hardcodes them."""
 from pathlib import Path
 
-# Project root = the folder that contains `src/`
+# Project root is 2 levels above __file__ here so
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
 DATA_RAW = PROJECT_ROOT / "data" / "raw"

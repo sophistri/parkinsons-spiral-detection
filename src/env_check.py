@@ -24,7 +24,7 @@ REQUIRED = {
     "joblib": "joblib",
 }
 
-
+#if it doesnt work, we get the list of missing libraries
 def check_imports(required):
     """Try importing each library. Return {pip_name: version or None}."""
     results = {}
@@ -41,13 +41,13 @@ def check_folders(dirs):
     """Return {folder_path: True/False} showing which folders exist."""
     return {str(d): d.exists() for d in dirs}
 
-
+# so that shuffles and "random" choices give the same result every run
 def set_seeds(seed=config.SEED):
     """Fix random seeds so runs can be repeated exactly."""
     random.seed(seed)
     np.random.seed(seed)
 
-
+#prints the env_check report to terminal
 def main():
     print(f"Python  : {sys.version.split()[0]}")
     print(f"System  : {platform.system()} {platform.release()}")
