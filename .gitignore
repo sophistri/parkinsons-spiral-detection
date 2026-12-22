@@ -9,3 +9,5 @@ data/processed/
 # Trained model files can be large so decide later what to keep
 models/*.pkl
 models/*.pt
+# Dataset licence is CC BY-NC-ND: do not redistribute images or adapted versions
+outputs/figures/
